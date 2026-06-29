@@ -19,10 +19,10 @@ voom-report.workspace = true
 # Web framework
 axum = { version = "0.8", features = ["tokio", "json"] }
 tower = { version = "0.5", features = ["util", "limit", "timeout"] }
-tower-http = { version = "0.6", features = ["cors", "fs", "set-header", "trace"] }
+tower-http = { version = "0.7", features = ["cors", "fs", "set-header", "trace"] }
 
 # Templates
-tera = "1"
+tera = "2"
 
 # Async
 tokio.workspace = true
@@ -57,4 +57,4 @@ workspace = true
 voom-domain = { workspace = true, features = ["testing"] }
 tempfile.workspace = true
 tokio = { workspace = true, features = ["test-util"] }
-axum-test = "20"
+axum-test = "21"
