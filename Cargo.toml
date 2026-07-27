@@ -118,10 +118,10 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tracing-test = "0.2"
 
 # WASM
-wasmtime = { version = "44", features = ["component-model"] }
+wasmtime = { version = "47", features = ["component-model"] }
 
 # Config
-toml = "0.9"
+toml = "1.1"
 
 # Database
 rusqlite = { version = "0.31", features = ["bundled"] }
